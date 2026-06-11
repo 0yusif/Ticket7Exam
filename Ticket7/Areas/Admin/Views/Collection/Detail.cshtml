@@ -1,0 +1,22 @@
+﻿@model DetailCollectionVM
+<div class="content-wrapper">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 grid-margin stretch-card">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title text-center mb-4">Detail Page</h4>
+                    <div class="text-center mb-4">
+                        <img src="~/assets/images/@Model.Image" class="img-fluid rounded" style="max-width:200px;">
+                    </div>
+                    <h1>@Model.Name</h1>
+                    <h1>@Model.Category</h1>
+                    <h1>@Model.Itemcollection</h1>
+                  
+                    <div class="text-center mt-4">
+                        <a class="btn btn-secondary" asp-action="index"> Back </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

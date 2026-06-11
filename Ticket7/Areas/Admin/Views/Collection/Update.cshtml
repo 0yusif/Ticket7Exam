@@ -1,0 +1,48 @@
+﻿@model UpdateCollectionVM
+<div class="content-wrapper">
+    <div class="row">
+        <div class="col-md-12 grid-margin">
+            <div class="d-flex justify-content-between flex-wrap">
+                <div class="d-flex align-items-end flex-wrap">
+                    <form method="post" enctype="multipart/form-data">
+                        <p>Update Collection</p>
+
+                        <div class="form-group">
+                           <img src="~/assets/images/@Model.Image" alt="Alternate Text" />
+                            @* <input asp-for="Photo" class="form-control" accept="image/*"> *@
+                           
+                        </div>   <div class="form-group">
+                            <label for="Photo">Image</label>
+                            <input asp-for="Photo" class="form-control" accept="image/*">
+                            <span asp-validation-for="Photo"></span>
+                            <span class="text-danger"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="Name">Name</label>
+                            <input asp-for="Name" class="form-control" placeholder="Name">
+                            <span asp-validation-for="Name"></span>
+                            <span class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="Category">Category</label>
+                            <input asp-for="Category" class="form-control" placeholder="Category">
+                            <span asp-validation-for="Category"></span>
+                            <span class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="Itemcollection">Itemcollection</label>
+                            <input asp-for="Itemcollection" class="form-control" placeholder="Itemcollection">
+                            <span asp-validation-for="Itemcollection"></span>
+                            <span class="text-danger"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Update</button>
+                        <a class="btn btn-secondary" asp-action="index">Cancel</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

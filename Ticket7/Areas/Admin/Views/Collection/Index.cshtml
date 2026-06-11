@@ -1,0 +1,49 @@
+﻿@model List<GetCollectionVM>
+@{
+    int count = 0;
+}
+<div class="content-wrapper">
+    <div class="row">
+        <div class=" grid-margin stretch-card">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title">Collection Table</h4>
+                    <p class="card-description">
+                        <a class="btn btn-success text-white" asp-action="create">Create</a>
+                    </p>
+                    <div class="table-responsive">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Count</th>
+                                    <th>Image</th>
+                                    <th>Name</th>
+                                    <th>ItemsInCollection</th>
+                                    <th>Category</th>
+                                    <th>Settings</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach(GetCollectionVM getCollectionVM in Model)
+                                {
+                                    <tr>
+                                        <td>@(++count)</td>
+                                        <td><img src="~/assets/images/@getCollectionVM.Image" style="width: 120px; height: auto;" /></td>
+                                        <td>@getCollectionVM.Name</td>
+                                        <td>@getCollectionVM.Itemcollection</td>
+                                        <td>@getCollectionVM.Category</td>
+                                        <td>
+                                            <a class="btn btn-warning text-white" asp-action="update" asp-route-id="@getCollectionVM.Id">Update</a>
+                                            <a class="btn btn-info text-white" asp-action="detail" asp-route-id="@getCollectionVM.Id">Detail</a>
+                                            <a class="btn btn-danger text-white" asp-action="delete" asp-route-id="@getCollectionVM.Id">Delete</a>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

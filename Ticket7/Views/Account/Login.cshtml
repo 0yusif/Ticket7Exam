@@ -1,0 +1,33 @@
+﻿<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<section class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-4 p-md-5">
+                    <h1 class="fw-bold mb-2">Login</h1>
+                    <p class="text-muted mb-4">Please enter your account details below.</p>
+                    <p class="text-muted mb-4">Don't have an account? <a>Register here</a>.</p>
+                    <form method="post">
+                        <div summary-modelonly class="text-danger mb-3"></div>
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold"></label>
+                            <input class="form-control" placeholder="Email or username">
+                            <span class="text-danger"></span>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold"></label>
+                            <input type="password" class="form-control" placeholder="Password">
+                            <span class="text-danger"></span>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input">
+                            <label class="form-check-label">Remember me </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 fw-bold py-3" asp-action="login">Login</button>
+                        <a class="btn btn-secondary">Go Back</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
